@@ -1,0 +1,15 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-sharks-blue: #005BA6;
+  --color-sharks-dark: #003B6F;
+  --color-sharks-light: #E8F1FA;
+  --color-sharks-white: #FFFFFF;
+  --color-sharks-gray: #F3F4F6;
+}
+
+body {
+  background: #F3F4F6;
+  color: #1f2937;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+}
